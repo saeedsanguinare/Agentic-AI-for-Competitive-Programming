@@ -5,6 +5,7 @@ sentence-transformers
 langchain==0.3.26
 langchain-openai
 langchain-community
+langchain-google-genai
 python-dotenv
 httpx
 aiofiles
